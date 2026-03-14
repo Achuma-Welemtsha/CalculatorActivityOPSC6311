@@ -1,0 +1,17 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!-- St10447955 -->
+<resources>
+
+    <!-- Background -->
+    <color name="background_dark">#121212</color>
+
+    <color name="button_purple">#6200EE</color>
+
+    <!-- Accent -->
+    <color name="accent_teal">#03DAC5</color>
+
+    <!-- Text -->
+    <color name="text_white">#FFFFFF</color>
+    <color name="hint_gray">#BBBBBB</color>
+
+</resources>

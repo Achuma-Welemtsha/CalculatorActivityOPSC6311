@@ -1,0 +1,103 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!-- St10447955 Achuma -->
+<!-- Calculator Layout -->
+<LinearLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    android:background="@color/background_dark"
+    android:gravity="center"
+    android:orientation="vertical"
+    android:padding="24dp">
+
+    <!-- Layout of the number1 and 2 inputs -->
+    <EditText
+        android:id="@+id/number1"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:hint="Number 1"
+        android:inputType="numberDecimal"
+        android:textColor="@color/text_white"
+        android:textColorHint="@color/hint_gray"
+        android:backgroundTint="@color/accent_teal"
+        android:padding="12dp"/>
+
+    <EditText
+        android:id="@+id/number2"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:hint="Number 2"
+        android:inputType="numberDecimal"
+        android:textColor="@color/text_white"
+        android:textColorHint="@color/hint_gray"
+        android:backgroundTint="@color/accent_teal"
+        android:layout_marginTop="12dp"
+        android:padding="12dp"/>
+
+    <!-- Calculator Button Layout -->
+    <LinearLayout
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:orientation="horizontal"
+        android:layout_marginTop="20dp">
+
+        <Button
+            android:id="@+id/btnAdd"
+            android:layout_width="0dp"
+            android:layout_height="wrap_content"
+            android:layout_weight="1"
+            android:text="+"
+            android:textColor="@color/text_white"
+            android:textSize="20sp"
+            android:backgroundTint="@color/button_purple"/>
+
+        <Button
+            android:id="@+id/btnSubtract"
+            android:layout_width="0dp"
+            android:layout_height="wrap_content"
+            android:layout_weight="1"
+            android:text="-"
+            android:textColor="@color/text_white"
+            android:textSize="20sp"
+            android:backgroundTint="@color/button_purple"/>
+    </LinearLayout>
+
+    <!-- Calculator Button Layout -->
+    <LinearLayout
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:orientation="horizontal"
+        android:layout_marginTop="10dp">
+
+        <Button
+            android:id="@+id/btnMultiply"
+            android:layout_width="0dp"
+            android:layout_height="wrap_content"
+            android:layout_weight="1"
+            android:text="*"
+            android:textColor="@color/text_white"
+            android:textSize="20sp"
+            android:backgroundTint="@color/button_purple"/>
+
+        <Button
+            android:id="@+id/btnDivide"
+            android:layout_width="0dp"
+            android:layout_height="wrap_content"
+            android:layout_weight="1"
+            android:text="/"
+            android:textColor="@color/text_white"
+            android:textSize="20sp"
+            android:backgroundTint="@color/button_purple"/>
+    </LinearLayout>
+
+    <!-- Results View -->
+    <TextView
+        android:id="@+id/resultView"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:text="Result:"
+        android:textSize="22sp"
+        android:textStyle="bold"
+        android:textColor="@color/accent_teal"
+        android:layout_marginTop="30dp"/>
+
+</LinearLayout>
